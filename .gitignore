@@ -14,3 +14,6 @@ transistor/
 wood/
 zipper/
 mvtec_anomaly_detection.tar.xz
+documents/
+.venv/
+.vscode/
