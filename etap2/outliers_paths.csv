@@ -1,0 +1,20 @@
+outlier_feature,outlier_group,anomaly_type,outlier_value,norm_bounds,rel_path
+mean_intensity,Cały zbiór (N=292),contamination,142.0,"[133.62, 141.62]",test\contamination\005.png
+mean_intensity,Cały zbiór (N=292),contamination,147.25,"[133.62, 141.62]",test\contamination\006.png
+mean_intensity,Cały zbiór (N=292),contamination,145.0,"[133.62, 141.62]",test\contamination\012.png
+mean_intensity,Cały zbiór (N=292),contamination,142.0,"[133.62, 141.62]",test\contamination\016.png
+mean_intensity,Cały zbiór (N=292),contamination,142.0,"[133.62, 141.62]",test\contamination\020.png
+std_intensity,Cały zbiór (N=292),broken_large,93.88,"[90.46, 93.52]",test\broken_large\003.png
+std_intensity,Cały zbiór (N=292),broken_large,90.44,"[90.46, 93.52]",test\broken_large\013.png
+std_intensity,Cały zbiór (N=292),broken_small,90.44,"[90.46, 93.52]",test\broken_small\017.png
+std_intensity,Cały zbiór (N=292),broken_small,90.38,"[90.46, 93.52]",test\broken_small\021.png
+std_intensity,Cały zbiór (N=292),contamination,88.88,"[90.46, 93.52]",test\contamination\005.png
+std_intensity,Cały zbiór (N=292),contamination,84.94,"[90.46, 93.52]",test\contamination\006.png
+std_intensity,Cały zbiór (N=292),contamination,89.25,"[90.46, 93.52]",test\contamination\011.png
+std_intensity,Cały zbiór (N=292),contamination,86.12,"[90.46, 93.52]",test\contamination\012.png
+std_intensity,Cały zbiór (N=292),contamination,89.19,"[90.46, 93.52]",test\contamination\016.png
+std_intensity,Cały zbiór (N=292),contamination,88.19,"[90.46, 93.52]",test\contamination\020.png
+std_intensity,Cały zbiór (N=292),good,90.44,"[90.46, 93.52]",train\good\144.png
+defect_area_pct,Klasa: broken_small,broken_small,8.0625,"[-0.48, 5.78]",test\broken_small\003.png
+defect_area_pct,Klasa: broken_small,broken_small,7.8007812,"[-0.48, 5.78]",test\broken_small\012.png
+defect_area_pct,Klasa: broken_large,broken_large,27.421875,"[0.50, 22.46]",test\broken_large\003.png

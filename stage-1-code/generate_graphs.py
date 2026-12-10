@@ -45,7 +45,7 @@ plt.xlabel("Kategoria / Typ anomalii", labelpad=8)
 plt.ylabel("Liczba próbek", labelpad=8)
 plt.legend(title="Zbiór", frameon=True)
 
-# Dodanie etykiet liczbowych nad słupkami (dobra praktyka raportowa)
+# Dodanie etykiet liczbowych nad słupkami
 for patch in ax.patches:
   height = patch.get_height()
   if height > 0:
